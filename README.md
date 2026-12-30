@@ -2,7 +2,7 @@
 
 A personal archive of 2026 by **Asiimwe Derick**, founder of DeryCode Technologies, Fort Portal, Uganda.
 
-**Live:** https://asiimwe3.github.io/year-in-review-2026/
+**Live:** https://year-in-review-2026-rho.vercel.app/
 
 Built for the [DEV New Year Challenge](https://dev.to/challenges/new-year-2026-12-30) — *Build Your 2026 Archive* prompt.
 
